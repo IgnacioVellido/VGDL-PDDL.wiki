@@ -17,7 +17,7 @@ usage: $ make parser/makefile OPTION [gi=VALUE] [go=VALUE]
   - gi: Path to VGDL description file
   - go: Name to be given to the output files
 ```
-The parser is also capable of producing HTN domains. For further information, go to [this repo](https://github.com/IgnacioVellido/VGDL-to-HTN-Parser)
+The parser is also capable of producing HTN domains. For further information, go to [this repo](https://github.com/IgnacioVellido/VGDL-to-HTN-Parser).
 
 ## :running: Running the agent
 
