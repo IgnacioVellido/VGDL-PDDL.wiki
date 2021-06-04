@@ -1,6 +1,6 @@
-### :pencil: Generation of PDDL domains
+## :pencil: Generation of PDDL domains
 
-The PDDL-parser module allows the generation of PDDL domains and configuration files from VGDL game descriptions.
+First, you will need to produce a PDDL domain and a configuration file for the agent to use. The PDDL-parser allows the generation of both files from the VGDL game description.
 
 The available options, with their parameters, are:
 
@@ -18,9 +18,9 @@ usage: $ make parser/makefile OPTION [gi=VALUE] [go=VALUE]
   - go: Name to be given to the output files
 ```
 
-### :running: Running the system
+## :running: Running the agent
 
-To run the system, execute the following command:
+To run the agent, execute the following command:
 
 ```sh
 $ java -jar target/GVGAI-PDDL-1.0.jar [ options ]
@@ -73,7 +73,7 @@ If you want to play a level of a given game to mess with it and understand it be
 $ java -jar target/GVGAI-PDDL-1.0.jar -g [gameIdx] -l [lvlIdx]
 ```
 
-#### :space_invader: Run system using configuration file
+#### :space_invader: Run agent using configuration file
 
 To run the system using the implemented planning agent, you must specify the path of a configuration file. To do so, run the
 system with the following options:
