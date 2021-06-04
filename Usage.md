@@ -9,7 +9,7 @@ usage: $ make parser/makefile OPTION [gi=VALUE] [go=VALUE]
 
 - help: Show help
 
-- pddl-game: Generate PDDL domain
+- pddl-game: Generate only the PDDL domain
   - gi: VGDL game description path.
   - go: Output path
 
