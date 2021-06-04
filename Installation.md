@@ -45,10 +45,7 @@ $ deactivate
 To create the executable JAR file, run either of these two commands:
 
 ```sh
-# Create executable file and run the tests
-$ mvn package
-
-# Create executable file without running the tests
+# Create executable file
 $ mvn package -DskipTests=true
 ```
 
