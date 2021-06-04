@@ -42,12 +42,12 @@ environment is active. If you want to exit the virtual environment, run the foll
 $ deactivate
 ```
 
-To create the executable JAR file, run either of these two commands:
+To create the executable JAR file, run this command:
 
 ```sh
 # Create executable file
 $ mvn package -DskipTests=true
 ```
 
-Either of them will generate the following JAR file: `target/GVGAI-PDDL-1.0.jar`. The `target/` directory
+It will generate the following JAR file: `target/GVGAI-PDDL-1.0.jar`. The `target/` directory
 also contains external dependencies. Without them, the JAR file can't be executed.
