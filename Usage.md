@@ -30,7 +30,7 @@ $ java -jar target/GVGAI-PDDL-1.0.jar [ options ]
 The detailed list of options are:
 
 ```
-Usage: GVGAI-PDDL [-dhsV] [--localhost] [-c=<configurationFile>] -g=<gameIdx>
+Usage: GVGAI-PDDL [-dhpsV] [--localhost] [-c=<configurationFile>] -g=<gameIdx>
                   -l=<levelIdx>
 Launches a new GVGAI game played by a planning agent or by a human.
   -c, --config=<configurationFile>
@@ -43,7 +43,7 @@ Launches a new GVGAI game played by a planning agent or by a human.
       --localhost          Call planner running on localhost.
   -p, --problem-only       Generate PDDL problem without calling the planner.
   -s, --save               Save runtime information (problems, plans and log).
-  -V, --version            Print version information and exit.
+  -v, --visuals            Show game visuals at runtime.
 ```
 
 The `levelIdx` parameter ranges from 0 to 4 (except . To find out what the `gameIdx` of a given
