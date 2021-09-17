@@ -11,7 +11,7 @@ You can also find more documentation (from [@Vol0kin](https://github.com/Vol0kin
 
 ## 📖 Parser documentation
 
-(Not yet) [Here]() you can find a detailed documentation of the parser (in Spanish) from [@IgnacioVellido](https://github.com/IgnacioVellido).
+[Here](https://github.com/IgnacioVellido/VGDL-PDDL/blob/main/doc/Thesis.pdf) you can find a detailed documentation of the parser (in Spanish).
 
 If you are interested in a HTN version of the parser, you can take a look at [VGDL-to-HTN-Parser](https://github.com/IgnacioVellido/VGDL-to-HTN-Parser).
 
@@ -19,7 +19,7 @@ If you are interested in a HTN version of the parser, you can take a look at [VG
 
 Under the ``results`` directory a bunch of experimental outputs can be found, and an Excel with the results of a IPC-like competition with 11 games and the planners:
 - Madagascar
-- A* Fast Downward
+- Fast Downward (A* and LAMA configurations)
 - Saarplan
 - LAPKT-DUAL-BFWS
 
